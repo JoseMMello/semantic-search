@@ -1,0 +1,49 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports:
+      - target: 3333
+        published: "3333"
+        protocol: tcp
+    environment:
+      - EMBEDDING_PROVIDER=${EMBEDDING_PROVIDER:-mock}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - OPENAI_EMBEDDING_MODEL=${OPENAI_EMBEDDING_MODEL:-text-embedding-3-small}
+      - VECTOR_STORE=${VECTOR_STORE:-qdrant}
+      - QDRANT_URL=http://qdrant:6333
+      - QDRANT_COLLECTION=meat_semantic_products
+    depends_on:
+      - qdrant
+    command: uvicorn backend.app.main:app --host 0.0.0.0 --port 3333
+
+  qdrant:
+    image: qdrant/qdrant:latest
+    ports:
+      - target: 6333
+        published: "6333"
+        protocol: tcp
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    ports:
+      - target: 5173
+        published: "5173"
+        protocol: tcp
+    volumes:
+      - ./frontend:/app
+      - frontend_node_modules:/app/node_modules
+    environment:
+      - VITE_API_BASE_URL=/api
+      - VITE_API_PROXY_TARGET=http://backend:3333
+    depends_on:
+      - backend
+
+volumes:
+  frontend_node_modules:
+  qdrant_data:

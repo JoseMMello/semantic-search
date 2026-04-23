@@ -1,0 +1,116 @@
+[
+  {
+    "id": "recipe-intent-001",
+    "document": "Intenção culinária: churrasco completo. O usuário pode buscar por carne para churrasco, carne para assar, carne para grelha, carne para brasa, picanha para churrasco, almoço de final de semana ou churrasco com amigos. Objetivo: montar uma cesta de churrasco com cortes bovinos adequados para grelha e itens complementares. Produtos principais recomendados: picanha bovina, fraldinha bovina, contra filé bovino, maminha bovina, costela bovina e linguiça toscana. Produtos complementares recomendados: sal grosso, carvão, pão de alho, farofa, vinagrete, chimichurri, queijo coalho, molho barbecue e cerveja. Ocasiões relacionadas: final de semana, almoço com amigos, comemoração e churrasco em família. Utensílios relacionados: churrasqueira, grelha, espeto, faca de churrasco e tábua de corte. Resultado esperado: carnes suculentas na brasa, preparo social e aumento de cesta com acompanhamentos.",
+    "metadata": {
+      "type": "recipe_intent",
+      "intent": "churrasco completo",
+      "canonicalQuery": "quero fazer churrasco",
+      "customerTerms": [
+        "carne para churrasco",
+        "quero fazer churrasco",
+        "carne para assar",
+        "carne para grelha",
+        "carne para brasa",
+        "qual carne comprar para churrasco",
+        "churrasco de final de semana"
+      ],
+      "preparationMethods": ["churrasco", "grelha", "brasa", "assar"],
+      "mainProducts": ["Picanha bovina", "Fraldinha bovina", "Contra filé bovino", "Maminha bovina", "Costela bovina", "Linguiça toscana"],
+      "complementaryProducts": ["Sal grosso", "Carvão", "Pão de alho", "Farofa", "Vinagrete", "Chimichurri", "Queijo coalho", "Molho barbecue", "Cerveja"],
+      "occasionTags": ["churrasco", "final de semana", "almoço com amigos", "comemoração"],
+      "expectedResult": "carnes suculentas na brasa e cesta completa para churrasco",
+      "notRecommendedFor": ["panela de pressão", "sopa", "cozimento em molho"],
+      "tags": ["churrasco", "grelha", "brasa", "picanha", "fraldinha", "sal grosso", "cesta complementar"]
+    }
+  },
+  {
+    "id": "recipe-intent-002",
+    "document": "Intenção culinária: bife acebolado. O usuário pode buscar por bife acebolado, carne para bife, bife com cebola, almoço rápido, janta simples ou comida caseira. Objetivo: recomendar cortes em bifes que funcionam bem em preparo rápido de frigideira. Produtos principais recomendados: patinho em bifes, alcatra em bifes, contra filé em bifes e coxão mole em bifes. Produtos complementares recomendados: cebola, alho, sal, pimenta do reino, manteiga, óleo, molho shoyu e cheiro verde. Acompanhamentos recomendados: arroz branco, feijão, batata frita, purê de batata e salada. Resultado esperado: bife macio, dourado e acebolado para refeição prática do dia a dia.",
+    "metadata": {
+      "type": "recipe_intent",
+      "intent": "bife acebolado",
+      "canonicalQuery": "quero fazer bife acebolado",
+      "customerTerms": ["quero fazer bife acebolado", "carne para bife", "bife com cebola", "bife para almoço", "carne rápida na frigideira"],
+      "preparationMethods": ["frigideira", "bife", "grelhado rápido", "acebolado"],
+      "mainProducts": ["Patinho em bifes", "Alcatra em bifes", "Contra filé em bifes", "Coxão mole em bifes"],
+      "complementaryProducts": ["Cebola", "Alho", "Sal", "Pimenta do reino", "Manteiga", "Óleo", "Molho shoyu", "Cheiro verde"],
+      "sideDishes": ["Arroz branco", "Feijão", "Batata frita", "Purê de batata", "Salada"],
+      "occasionTags": ["almoço rápido", "dia a dia", "janta simples", "comida caseira"],
+      "expectedResult": "bife macio com cebola dourada e preparo rápido",
+      "notRecommendedFor": ["cozimento longo", "panela de pressão", "sopa"],
+      "tags": ["bife", "cebola", "frigideira", "rápido", "caseiro"]
+    }
+  },
+  {
+    "id": "recipe-intent-003",
+    "document": "Intenção culinária: carne de panela. O usuário pode buscar por carne de panela, carne para pressão, carne que fica macia, carne com molho, cozido, almoço de domingo ou comida caseira. Objetivo: recomendar cortes bovinos com bom resultado em cozimento úmido, pressão ou preparo longo. Produtos principais recomendados: acém bovino, músculo bovino, paleta bovina e peito bovino. Produtos complementares recomendados: cebola, alho, batata, cenoura, tomate, molho de tomate, caldo de carne, louro e cheiro verde. Acompanhamentos recomendados: arroz branco, polenta, purê de batata e mandioca. Resultado esperado: carne macia após cozimento prolongado, molho encorpado e prato familiar.",
+    "metadata": {
+      "type": "recipe_intent",
+      "intent": "carne de panela",
+      "canonicalQuery": "quero fazer carne de panela",
+      "customerTerms": ["quero fazer carne de panela", "carne para pressão", "carne que fica macia", "carne com molho", "carne para cozido", "carne para almoço de domingo"],
+      "preparationMethods": ["panela", "panela de pressão", "cozimento lento", "cozido", "molho"],
+      "mainProducts": ["Acém bovino", "Músculo bovino", "Paleta bovina", "Peito bovino"],
+      "complementaryProducts": ["Cebola", "Alho", "Batata", "Cenoura", "Tomate", "Molho de tomate", "Caldo de carne", "Louro", "Cheiro verde"],
+      "sideDishes": ["Arroz branco", "Polenta", "Purê de batata", "Mandioca"],
+      "occasionTags": ["almoço em família", "domingo", "comida caseira", "prato reconfortante"],
+      "expectedResult": "carne macia, molho encorpado e bom rendimento",
+      "notRecommendedFor": ["churrasco", "grelha rápida", "bife rápido"],
+      "tags": ["panela", "pressão", "cozimento lento", "molho", "macia"]
+    }
+  },
+  {
+    "id": "recipe-intent-004",
+    "document": "Intenção culinária: hambúrguer artesanal. O usuário pode buscar por hambúrguer caseiro, burger artesanal, carne moída para hambúrguer, blend para hambúrguer ou lanche com amigos. Objetivo: recomendar carnes moídas ou blends com gordura adequada para hambúrguer suculento. Produtos principais recomendados: blend para hambúrguer bovino, acém moído, fraldinha moída e brisket moído. Produtos complementares recomendados: pão brioche, queijo cheddar, queijo prato, cebola roxa, picles, alface, tomate, bacon, maionese, ketchup e mostarda. Resultado esperado: hambúrguer suculento, montagem completa e cesta de lanche.",
+    "metadata": {
+      "type": "recipe_intent",
+      "intent": "hambúrguer artesanal",
+      "canonicalQuery": "quero fazer hambúrguer artesanal",
+      "customerTerms": ["quero fazer hambúrguer", "burger caseiro", "hambúrguer artesanal", "carne moída para hambúrguer", "blend para hambúrguer"],
+      "preparationMethods": ["chapa", "frigideira", "grelha", "hambúrguer"],
+      "mainProducts": ["Blend para hambúrguer bovino", "Acém moído", "Fraldinha moída", "Brisket moído"],
+      "complementaryProducts": ["Pão brioche", "Queijo cheddar", "Queijo prato", "Cebola roxa", "Picles", "Alface", "Tomate", "Bacon", "Maionese", "Ketchup", "Mostarda"],
+      "occasionTags": ["lanche", "final de semana", "encontro com amigos", "jantar informal"],
+      "expectedResult": "hambúrguer suculento com montagem completa",
+      "notRecommendedFor": ["sopa", "panela de pressão", "cozido"],
+      "tags": ["hambúrguer", "burger", "lanche", "carne moída", "blend"]
+    }
+  },
+  {
+    "id": "recipe-intent-005",
+    "document": "Intenção culinária: strogonoff de carne. O usuário pode buscar por strogonoff, carne para strogonoff, carne em tiras, almoço rápido, jantar prático ou receita clássica. Objetivo: recomendar cortes macios em tiras para cozimento rápido e molho cremoso. Produtos principais recomendados: filé mignon em tiras, alcatra em tiras e patinho em tiras. Produtos complementares recomendados: creme de leite, ketchup, mostarda, champignon, cebola, alho, manteiga, sal e pimenta. Acompanhamentos recomendados: arroz branco e batata palha. Resultado esperado: prato cremoso, rápido e familiar.",
+    "metadata": {
+      "type": "recipe_intent",
+      "intent": "strogonoff de carne",
+      "canonicalQuery": "quero fazer strogonoff de carne",
+      "customerTerms": ["quero fazer strogonoff", "carne para strogonoff", "carne em tiras", "strogonoff rápido", "jantar prático"],
+      "preparationMethods": ["frigideira", "panela", "tiras", "molho cremoso", "preparo rápido"],
+      "mainProducts": ["Filé mignon em tiras", "Alcatra em tiras", "Patinho em tiras"],
+      "complementaryProducts": ["Creme de leite", "Ketchup", "Mostarda", "Champignon", "Cebola", "Alho", "Manteiga", "Sal", "Pimenta"],
+      "sideDishes": ["Arroz branco", "Batata palha"],
+      "occasionTags": ["almoço rápido", "jantar", "receita clássica", "dia a dia"],
+      "expectedResult": "strogonoff cremoso com carne macia em tiras",
+      "notRecommendedFor": ["churrasco", "cozimento longo", "sopa"],
+      "tags": ["strogonoff", "cremoso", "rápido", "carne em tiras", "clássico"]
+    }
+  },
+  {
+    "id": "recipe-intent-006",
+    "document": "Intenção culinária: carne desfiada. O usuário pode buscar por carne desfiada, carne que desmancha, carne para recheio, carne para sanduíche, carne para marmita ou carne na pressão. Objetivo: recomendar cortes que ficam macios e desfiam bem após cozimento úmido ou pressão. Produtos principais recomendados: acém bovino, músculo bovino, peito bovino e paleta bovina. Produtos complementares recomendados: cebola, alho, molho de tomate, páprica, cominho, cheiro verde e pimentão. Acompanhamentos recomendados: pão francês, arroz, purê, mandioca e tortilhas. Resultado esperado: carne macia, úmida e fácil de desfiar para recheios e marmitas.",
+    "metadata": {
+      "type": "recipe_intent",
+      "intent": "carne desfiada",
+      "canonicalQuery": "quero fazer carne desfiada",
+      "customerTerms": ["quero fazer carne desfiada", "carne que desmancha", "carne para recheio", "carne para sanduíche", "carne para marmita", "carne na pressão"],
+      "preparationMethods": ["panela de pressão", "cozimento lento", "desfiar", "molho"],
+      "mainProducts": ["Acém bovino", "Músculo bovino", "Peito bovino", "Paleta bovina"],
+      "complementaryProducts": ["Cebola", "Alho", "Molho de tomate", "Páprica", "Cominho", "Cheiro verde", "Pimentão"],
+      "sideDishes": ["Pão francês", "Arroz", "Purê", "Mandioca", "Tortilhas"],
+      "occasionTags": ["marmita", "recheio", "dia a dia", "sanduíche"],
+      "expectedResult": "carne macia que desfia facilmente e serve como base versátil",
+      "notRecommendedFor": ["bife rápido", "grelha rápida", "churrasco premium"],
+      "tags": ["desfiada", "pressão", "recheio", "marmita", "cozimento lento"]
+    }
+  }
+]
